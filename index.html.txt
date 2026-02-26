@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guadalfeo Landscape Walk</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+font-family: 'Inter', sans-serif;
+background-color: #f6f2e8;
+color: #2c332e;
+line-height: 1.8;
+-webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+font-family: 'Playfair Display', serif;
+font-weight: 500;
+letter-spacing: 0.5px;
+}
+
+section {
+padding: 100px 8%;
+max-width: 1200px;
+margin: auto;
+}
+
+.hero {
+height: 100vh;
+background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+color: white;
+}
+
+.hero h1 {
+font-size: 3.8rem;
+max-width: 900px;
+}
+
+.hero p {
+margin-top: 25px;
+font-size: 1.3rem;
+max-width: 700px;
+}
+
+.buttons {
+margin-top: 40px;
+}
+
+.button {
+padding: 14px 36px;
+margin: 10px;
+border: 1px solid white;
+color: white;
+text-decoration: none;
+transition: all 0.3s ease;
+}
+
+.button:hover {
+background: white;
+color: #2c332e;
+}
+
+.alt-button {
+background: #5e6f5c;
+border: none;
+}
+
+.alt-button:hover {
+background: #435041;
+color: white;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 40px;
+margin-top: 60px;
+}
+
+.card {
+padding: 35px;
+background: #ebe4d4;
+transition: transform 0.3s ease;
+}
+
+.card:hover {
+transform: translateY(-6px);
+}
+
+.pricing-wrapper {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 40px;
+margin-top: 50px;
+}
+
+.price-card {
+background: #e2dac6;
+padding: 40px;
+}
+
+.gallery {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 20px;
+}
+
+.gallery img {
+width: 100%;
+height: 350px;
+object-fit: cover;
+}
+
+.contact-form {
+max-width: 600px;
+margin-top: 40px;
+}
+
+input, textarea {
+width: 100%;
+padding: 15px;
+margin-bottom: 15px;
+border: 1px solid #cfc6b5;
+font-family: 'Inter', sans-serif;
+background: #faf7f0;
+}
+
+input[type="submit"] {
+background: #5e6f5c;
+color: white;
+border: none;
+cursor: pointer;
+transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+background: #435041;
+}
+
+footer {
+background: #2c332e;
+color: white;
+text-align: center;
+padding: 50px 20px;
+font-size: 0.9rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>Read the Landscape of the Guadalfeo</h1>
+<p>A guided historical walking experience through 2,000 years of living landscape in the Alpujarra.</p>
+<div class="buttons">
+<a href="#about" class="button">Discover the Walk</a>
+<a href="#contact" class="button alt-button">Book Your Tour</a>
+</div>
+</section>
+
+<section id="about">
+<h2>This Is Not a Hike. It’s a Reading of the Land.</h2>
+<p>
+This guided walk explores the corridor between Órgiva and Los Tablones along the Guadalfeo River. 
+Participants discover how geography shaped pre-Roman movement routes, Roman transport logic, Muslim irrigation engineering, terraced agriculture and the continuity of landscape use across centuries.
+</p>
+<p>
+There are no monumental ruins. The land itself carries the memory.
+</p>
+</section>
+
+<section>
+<h2>The Guadalfeo River</h2>
+<p>
+The Guadalfeo River is the living artery of the valley. Floodplains, mid-slope paths, irrigation channels and crossings shaped settlement, agriculture and survival. Every civilization followed its logic.
+</p>
+</section>
+
+<section>
+<h2>What You Will Discover</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Roman Layer</h3>
+<p>Route engineering, river crossings and agricultural plains shaped by infrastructure thinking.</p>
+</div>
+
+<div class="card">
+<h3>Al-Andalus Layer</h3>
+<p>Acequias, terraces and refined water systems defining village life.</p>
+</div>
+
+<div class="card">
+<h3>Mountain & Movement</h3>
+<p>Ancient paths reused across centuries for trade, farming and survival.</p>
+</div>
+
+<div class="card">
+<h3>Landscape Memory</h3>
+<p>Geography preserving history without monuments.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Tour Details</h2>
+
+<div class="pricing-wrapper">
+
+<div class="price-card">
+<h3>Standard Walk</h3>
+<p>2.5–3 hours</p>
+<p>€25–30 per person (6–12)</p>
+<p>€35–40 per person (3–5)</p>
+<p>€150–180 private group</p>
+</div>
+
+<div class="price-card">
+<h3>Extended Historical Walk</h3>
+<p>In-depth interpretation</p>
+<p>€35–45 per person</p>
+<p>€180–220 private group</p>
+<p>Small groups. Slow travel. Low impact.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+<h2>About the Guide</h2>
+<p>
+A landscape interpreter connecting Roman engineering, Al-Andalus irrigation systems and the living geography of the Guadalfeo valley.
+</p>
+<p>
+Languages spoken: English, Spanish, Italian, German, Swedish.
+</p>
+</section>
+
+<section>
+<h2>Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+</div>
+</section>
+
+<section id="contact">
+<h2>Walk Through 2,000 Years of Living Landscape</h2>
+
+<div class="contact-form">
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="5" placeholder="Your Message"></textarea>
+<input type="submit" value="Send Booking Request">
+</form>
+</div>
+
+</section>
+
+<footer>
+Alpujarra, Granada, Spain | Guadalfeo Landscape Walk
+</footer>
+
+</body>
+</html>
